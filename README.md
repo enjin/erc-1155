@@ -11,3 +11,4 @@ Run `npm install` in the root directory.
 
 ## Unit Tests
 Run `npm test` to run the unit tests.
+Welcome to Multi-Token Gaming: ERC-1155's multi-asset standard is perfect for gaming—new contributors, start your first item set with the Batch Mint tutorial. Tip: Use the Enjin SDK for metadata!
